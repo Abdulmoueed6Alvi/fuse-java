@@ -1,0 +1,22 @@
+Fuse.js for Java
+Copyright 2026 Abdul Moueed Alvi
+
+This product is a Java port of Fuse.js (https://github.com/krisk/Fuse),
+which is licensed under the Apache License, Version 2.0:
+
+  Fuse.js - Lightweight fuzzy-search (http://fusejs.io)
+  Copyright 2017 Kirollos Risk
+  Copyright (c) 2026 Kiro Risk (http://kiro.me)
+
+JsMath.pow is a port of the pow function in V8 (src/base/ieee754.cc),
+which is derived from fdlibm:
+
+  Copyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.
+  Developed at SunSoft, a Sun Microsystems, Inc. business.
+  Permission to use, copy, modify, and distribute this software is freely
+  granted, provided that this notice is preserved.
+
+  Copyright 2016 the V8 project authors. All rights reserved.
+  (BSD-style license: https://github.com/v8/v8/blob/main/LICENSE)
+
+This project is not affiliated with or endorsed by the Fuse.js project.
