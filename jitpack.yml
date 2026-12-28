@@ -1,4 +1,6 @@
 jdk:
   - openjdk11
 install:
-  - mvn -B -DskipTests install
+  - curl -fsSL https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.9/apache-maven-3.9.9-bin.tar.gz -o /tmp/maven.tgz || curl -fsSL https://archive.apache.org/dist/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.tar.gz -o /tmp/maven.tgz
+  - tar xzf /tmp/maven.tgz -C /tmp
+  - /tmp/apache-maven-3.9.9/bin/mvn -B -DskipTests install

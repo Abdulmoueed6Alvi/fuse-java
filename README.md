@@ -55,12 +55,12 @@ The package is on JitPack:
 <dependency>
   <groupId>com.github.Abdulmoueed6Alvi</groupId>
   <artifactId>fuse-java</artifactId>
-  <version>v0.1.0</version>
+  <version>v0.1.1</version>
 </dependency>
 ```
 
 Gradle: add `maven { url 'https://jitpack.io' }` to your repositories, then
-`implementation 'com.github.Abdulmoueed6Alvi:fuse-java:v0.1.0'`.
+`implementation 'com.github.Abdulmoueed6Alvi:fuse-java:v0.1.1'`.
 
 ## Usage
 

@@ -3,6 +3,13 @@
 All notable changes to this project are documented in this file. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-28
+
+### Fixed
+
+- The JitPack build of 0.1.0 failed because JitPack's build image had an older Maven than the compiler plugin
+  needs. JitPack now downloads Maven 3.9.9 before building. The library itself is unchanged.
+
 ## [0.1.0] - 2026-12-27
 
 ### Added
@@ -19,4 +26,5 @@ All notable changes to this project are documented in this file. The format foll
 - Tests that run random scenarios in Fuse.js with Node.js and compare results, scores, match ranges and index
   JSON byte for byte.
 
+[0.1.1]: https://github.com/Abdulmoueed6Alvi/fuse-java/releases/tag/v0.1.1
 [0.1.0]: https://github.com/Abdulmoueed6Alvi/fuse-java/releases/tag/v0.1.0
